@@ -1,0 +1,17 @@
+server:
+  port: 1038
+
+spring:
+  application:
+    name: BANK-TRANSACTION-SERVICE
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/banking_tx?createDatabaseIfNotExist=true&useSSL=false
+    username: root
+    password: qaisar786
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true

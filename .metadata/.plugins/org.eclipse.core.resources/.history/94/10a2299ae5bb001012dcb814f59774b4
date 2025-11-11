@@ -1,0 +1,5 @@
+package nt.repo;
+
+public interface UserRepository {
+
+}

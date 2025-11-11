@@ -1,0 +1,5 @@
+package nt.entity;
+
+public class User {
+
+}

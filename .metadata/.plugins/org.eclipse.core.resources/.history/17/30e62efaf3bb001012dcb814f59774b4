@@ -1,0 +1,59 @@
+package nt.controller;
+
+import java.util.List;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.web.bind.annotation.DeleteMapping;
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.PathVariable;
+import org.springframework.web.bind.annotation.PostMapping;
+import org.springframework.web.bind.annotation.PutMapping;
+import org.springframework.web.bind.annotation.RequestBody;
+import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.RestController;
+
+import nt.entity.OrderEntity;
+import nt.repository.OrderRepository;
+
+@RestController
+@RequestMapping("api/orders")
+public class OrderController {
+	@Autowired
+ private final OrderRepository orderRepo;
+
+	public OrderController(OrderRepository orderRepo) {
+		this.orderRepo = orderRepo;
+	}
+	
+	@GetMapping
+	public List<OrderEntity> getAllOrders(){
+		return orderRepo.findAll();
+	}
+	
+	@GetMapping("/{id}")
+	public OrderEntity orderOne(@PathVariable Long id) {
+		return orderRepo.findById(id).orElseThrow();}
+	
+	@GetMapping("/by-user{userId}")
+	public List<OrderEntity> findByUser(@PathVariable Long userId){
+		return orderRepo.findByUserId(userId);
+	}
+	@PostMapping
+	public OrderEntity createOrder( @RequestBody OrderEntity order) {
+		return orderRepo.save(order);
+	}
+	
+	@PutMapping("/{id}")
+	public OrderEntity updateOrder(@PathVariable Long id,@RequestBody OrderEntity orderE) {
+		OrderEntity oe=orderRepo.findById(id).orElseThrow();
+		oe.setUserId(orderE.getUserId());
+		oe.setItems(orderE.getItems());
+		oe.setQuantity(orderE.getQuantity());
+		oe.setPrice(orderE.getPrice());
+		return orderRepo.save(oe);
+	}
+	@DeleteMapping("/{id}")
+	public void deleteOrder(@PathVariable Long id) {
+		orderRepo.deleteById(id);
+	}
+}

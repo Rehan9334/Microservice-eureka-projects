@@ -1,0 +1,13 @@
+server:
+  port: 8761
+
+spring:
+  application:
+    name: BANK-DISCOVERY-SERVER
+
+eureka:
+  client:
+    register-with-eureka: false   # Server doesn’t register itself
+    fetch-registry: false         # Doesn’t need to fetch other services
+  server:
+    wait-time-in-ms-when-sync-empty: 0

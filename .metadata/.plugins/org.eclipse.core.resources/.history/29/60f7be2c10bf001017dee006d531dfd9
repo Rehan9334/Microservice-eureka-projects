@@ -1,0 +1,5 @@
+package nit.model;
+
+public class TransferEvent {
+
+}

@@ -1,0 +1,36 @@
+package nit.service;
+
+import org.springframework.stereotype.Service;
+import org.springframework.web.client.RestTemplate;
+
+import lombok.RequiredArgsConstructor;
+import nit.entity.Order;
+import nit.kafka.OrderEventProducer;
+import nit.repository.OrderRepository;
+
+@Service
+@RequiredArgsConstructor
+public class OrderService {
+
+	private final OrderRepository orderRepo;
+	private final OrderEventProducer producer;
+	private RestTemplate restTemplate=new RestTemplate();
+	
+	public Order placeOrder(Order order) {
+		order.setStatus("pending");
+		Order saved=orderRepo.save(order);
+		
+		try {
+			
+			String reponse=restTemplate.postForObject(
+					 "http://localhost:8084/payments", order, String.class);
+			System.out.println("Payment response: \" + response");
+			saved.setStatus("Sucess");
+		} catch (Exception ex) {
+			System.out.println("❌ Payment failed: " + ex.getMessage());
+            saved.setStatus("FAILED");
+            producer.sendOrderStatus(saved.getId(), "FAILED");
+		}
+		return orderRepo.save(saved);
+	}
+}

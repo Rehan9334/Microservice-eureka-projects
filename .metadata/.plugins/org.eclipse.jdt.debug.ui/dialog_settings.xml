@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="org.eclipse.jdt.debug.ui.MAIN_METHOD_SELECTION_DIALOG">
+		<item key="ShowStatusLine" value="true"/>
+		<item key="History" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;&#x0D;&#x0A;&lt;History&gt;&#x0D;&#x0A;&lt;historyRootNode&gt;&#x0D;&#x0A;&lt;infoNode&gt;=DemoProject-01/src\/test\/java&amp;lt;nit.DemoProject_01.com{DependencyManagementTest.java[DependencyManagementTest&lt;/infoNode&gt;&#x0D;&#x0A;&lt;infoNode&gt;=student-management/src\/main\/java&amp;lt;com.example.student_management{StudentManagementApplication.java[StudentManagementApplication&lt;/infoNode&gt;&#x0D;&#x0A;&lt;infoNode&gt;=DemoProject-01/src\/main\/java&amp;lt;nit.DemoProject_01.com{App.java[App&lt;/infoNode&gt;&#x0D;&#x0A;&lt;infoNode&gt;=SpringBootProject-01/C:\/Users\/rehan\/.m2\/repository\/net\/bytebuddy\/byte-buddy-agent\/1.17.7\/byte-buddy-agent-1.17.7.jar=/maven.pomderived=/true=/=/test=/true=/=/maven.groupId=/net.bytebuddy=/=/maven.artifactId=/byte-buddy-agent=/=/maven.version=/1.17.7=/=/maven.scope=/test=/=/maven.pomderived=/true=/&amp;lt;net.bytebuddy.agent(Attacher.class[Attacher&lt;/infoNode&gt;&#x0D;&#x0A;&lt;infoNode&gt;=MiniSpringBootProject-2/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&amp;lt;com.nt{MiniSpringBootProject2Application.java[MiniSpringBootProject2Application&lt;/infoNode&gt;&#x0D;&#x0A;&lt;infoNode&gt;=api-gateway/C:\/Users\/rehan\/.m2\/repository\/org\/bouncycastle\/bcprov-jdk18on\/1.78\/bcprov-jdk18on-1.78.jar=/maven.pomderived=/true=/=/maven.groupId=/org.bouncycastle=/=/maven.artifactId=/bcprov-jdk18on=/=/maven.version=/1.78=/=/maven.scope=/compile=/=/maven.pomderived=/true=/&amp;lt;org.bouncycastle.crypto.examples(DESExample.class[DESExample&lt;/infoNode&gt;&#x0D;&#x0A;&lt;infoNode&gt;=api-gateway/C:\/Users\/rehan\/.m2\/repository\/org\/springframework\/boot\/spring-boot\/3.2.7\/spring-boot-3.2.7.jar=/maven.pomderived=/true=/=/maven.groupId=/org.springframework.boot=/=/maven.artifactId=/spring-boot=/=/maven.version=/3.2.7=/=/maven.scope=/compile=/=/maven.pomderived=/true=/&amp;lt;org.springframework.boot(SpringApplication.class[SpringApplication&lt;/infoNode&gt;&#x0D;&#x0A;&lt;/historyRootNode&gt;&#x0D;&#x0A;&lt;/History&gt;"/>
+		<section name="DialogBoundsSettings">
+			<item key="DIALOG_HEIGHT" value="1030"/>
+			<item key="DIALOG_WIDTH" value="1942"/>
+			<item key="DIALOG_X_ORIGIN" value="0"/>
+			<item key="DIALOG_Y_ORIGIN" value="0"/>
+			<item key="DIALOG_FONT_NAME" value="1|Segoe UI|9.0|0|WINDOWS|1|-18|0|0|0|400|0|0|0|1|0|0|0|0|Segoe UI"/>
+		</section>
+	</section>
+</section>

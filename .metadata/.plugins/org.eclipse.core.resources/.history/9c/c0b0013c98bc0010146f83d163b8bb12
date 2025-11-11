@@ -1,0 +1,17 @@
+#spring.application.name=config-server
+
+# Application info
+server.port=1024
+spring.application.name=config-server
+
+# Point to your GitHub repo or local path
+spring.cloud.config.server.git.uri=https://github.com/Rehan9334/library-config-repo
+spring.cloud.config.server.git.clone-on-start=true
+
+# (Optional: if your repo is private)
+# spring.cloud.config.server.git.username=your_github_username
+# spring.cloud.config.server.git.password=your_github_token
+
+# Register with Eureka (optional)
+eureka.client.service-url.defaultZone=http://localhost:8761/eureka
+

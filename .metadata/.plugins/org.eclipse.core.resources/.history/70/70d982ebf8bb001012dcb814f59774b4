@@ -1,0 +1,5 @@
+package nt.dto;
+
+public class UserDTO {
+
+}

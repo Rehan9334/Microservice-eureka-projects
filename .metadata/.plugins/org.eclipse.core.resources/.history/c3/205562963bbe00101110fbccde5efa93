@@ -1,0 +1,5 @@
+package nit.repository;
+
+public interface ProductRepository {
+
+}

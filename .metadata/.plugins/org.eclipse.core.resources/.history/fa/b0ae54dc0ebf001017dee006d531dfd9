@@ -1,0 +1,19 @@
+package nit.entity;
+
+import java.math.BigDecimal;
+import java.time.Instant;
+
+import jakarta.persistence.Entity;
+import lombok.Data;
+
+@Data
+@Entity
+public class Transaction {
+
+	private Long id;
+	private Long fromAccountId;
+	private Long toAccountId;
+	private BigDecimal amount;
+	private String status;
+	private Instant createdAt = Instant.now();
+}

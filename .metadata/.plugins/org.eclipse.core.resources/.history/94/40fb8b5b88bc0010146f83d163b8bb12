@@ -1,0 +1,23 @@
+package nt.service;
+
+import org.springframework.stereotype.Service;
+import org.springframework.web.reactive.function.client.WebClient;
+
+import io.github.resilience4j.circuitbreaker.annotation.CircuitBreaker;
+import io.github.resilience4j.retry.annotation.Retry;
+import lombok.RequiredArgsConstructor;
+import nt.dto.UserDTO;
+
+@Service
+@RequiredArgsConstructor
+public class UserClient {
+
+	private final WebClient.Builder webClient;
+	
+	@CircuitBreaker(name = "userServiceClient", fallbackMethod = "getUserFallback")
+	@Retry(name = "userServiceClient")
+	
+	public UserDTO getUserById(Long userId) {
+		
+	}
+}

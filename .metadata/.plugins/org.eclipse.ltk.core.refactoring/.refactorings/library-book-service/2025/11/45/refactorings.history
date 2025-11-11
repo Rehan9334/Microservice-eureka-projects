@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename type &apos;nt.config.WebClientConfig&apos; to &apos;RestTemplateConfig&apos;&#x0D;&#x0A;- Original project: &apos;library-book-service&apos;&#x0D;&#x0A;- Original element: &apos;nt.config.WebClientConfig&apos;&#x0D;&#x0A;- Renamed element: &apos;nt.config.RestTemplateConfig&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename type &apos;WebClientConfig&apos;" flags="589830" id="org.eclipse.jdt.ui.rename.type" input="/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;nt.config{WebClientConfig.java[WebClientConfig" matchStrategy="1" name="RestTemplateConfig" qualified="false" references="true" similarDeclarations="false" stamp="1762596570521" textual="false" version="1.0"/>
+</session>

@@ -1,0 +1,17 @@
+package nit.service;
+
+import org.springframework.stereotype.Service;
+
+import nit.repository.AccountRepository;
+
+@Service
+public class AccountService {
+
+	private final AccountRepository repo;
+
+	public AccountService(AccountRepository repo) {
+		this.repo = repo;
+	}
+	
+	
+}

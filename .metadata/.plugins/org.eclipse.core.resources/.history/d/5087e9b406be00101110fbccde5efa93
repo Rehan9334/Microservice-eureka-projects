@@ -1,0 +1,6 @@
+package nit.entity;
+
+
+public class User {
+
+}
